@@ -1,0 +1,23 @@
+# Roblox Studio
+*.rbxl
+*.rbxlx
+*.lock
+
+# Rojo
+sourcemap.json
+
+# Build
+build/
+dist/
+
+# VS Code
+.vscode/
+
+# Temporary
+*.tmp
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
